@@ -10,4 +10,5 @@
 * Choose an exit cell in the maze.
 * Repeatedly generate and play through mazes without having to restart the application.
 * Control the difficulty of the maze (difficulty is currently undefined).
- 
+* Have some sort of score for completion of maze.
+* Incorporate "seeding" of mazes.
