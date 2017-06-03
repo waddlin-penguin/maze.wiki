@@ -1,4 +1,5 @@
 # Immediate TODO
+1. Complete the graph data structure.
 1. Implement randomized_kruskal on the graph data structure.
 1. Learn how to incorporate a third party graphics library for drawing.
 1. Draw a graph onto a window
